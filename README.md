@@ -4,7 +4,7 @@
 
 ### 👥 The Team
 - **Haytham Abouelfaid** - Full Stack Developer
-- **Aliza Ahmed** - Frontend & UI/UX Designer
+- **Aliza Ahmad** - Frontend & UI/UX Designer
 - **Hiba Basharat** - Data Analyst & Scam Research
 
 ---
